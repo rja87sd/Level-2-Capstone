@@ -8,95 +8,188 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
 </head>
 
-<body>
-    <header>
-        <p>
-            Nacho Problem
-        </p>
+<body class="bg-stone-200 text-stone-800">
+    <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
 
-        <nav>
-            <ul>
+        <!-- Nav Bar -->
+        <nav class="flex flex-wrap justify-between items-center gap-3">
+
+            <a href="#" class="text-4xl font-bold text-teal-300">Nacho Problem</a>
+
+            <ul class="flex gap-6 text-sm font-medium">
                 <li>
-                    <a href="#products">Menu</a>
+                    <a href="#menu" class="hover:text-teal-300">Menu</a>
                 </li>
-
                 <li>
-                    <a href="#hours">Hours</a>
+                    <a href="#hours" class="hover:text-teal-300">Hours</a>
                 </li>
-
                 <li>
-                    <a href="#location">Location</a>
+                    <a href="#location" class="hover:text-teal-300">Location</a>
                 </li>
-
                 <li>
-                    <a href="#Chat">Chat with Chip</a>
+                    <a href="#chat" class="bg-teal-600 px-3 py-1 rounded-md hover:bg-teal-500">Ask Chip</a>
                 </li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section id="hero">
-            <h1>Nacho Problem</h1>
-            <p>Big Flavor, Zero Worries.</p>
-            <a href="#products">Check Out Our Menu</a>
+        <!-- Hero Section -->
+        <section id="hero" class="bg-stone-800 text-stone-100 py-20 px-4">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold md:text-6xl">Nacho Problem</h1>
+                <p class="text-teal-300 text-xl uppercase mb-8">Big Flavor. Zero Worries.</p>
+                <a href="#menu"
+                    class="text-stone-300 bg-teal-600 px-6 py-3 rounded-md hover:bg-teal-500 hover:text-stone-600">Check
+                    Out Our Menu</a>
+            </div>
         </section>
 
-        <section id="products">
-            <h2>Menu</h2>
+        <!-- Menu Section -->
+        <section id="menu" class="m-8">
+            <h2 class="text-3xl">Menu</h2>
+            <p class="text-stone-600 mt-2 mb-8">All dishes come with your choice of rice or beans, guacamole, chili
+                sauce, and drink.</p>
+
+            <!-- Card Container -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/nachos.webp" alt="Loaded Nachos" class="w-full object-cover rounded-xl mb-1">
+                    <h3>Nacho Average Nachos</h3>
+                    <p class="text-sm font-bold text-teal-700 ">Tortilla chips piled high with seasoned beef, queso,
+                        pico de gallo, jalapeños and sour cream.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;11&period;99</p>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/tacos.webp" alt="Street Tacos" class="w-full object-cover rounded-xl mb-1">
+                    <h3>Taco 'Bout It</h3>
+                    <p class="text-sm font-bold text-teal-700 ">Three street tacos with seasoned carne asada, cilantro,
+                        onions and fresh lime.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;9&period;99</p>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/wrap.webp" alt="Big Burrito Wrap" class="w-full object-cover rounded-xl mb-1">
+                    <h3>The Big Wrap</h3>
+                    <p class="text-sm font-bold text-teal-700 ">A loaded burrito with grilled chicken, rice, black
+                        beans, cheese and house salsa.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;12&period;49</p>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/quesadilla.webp" alt="Chicken Quesadilla"
+                        class="w-full object-cover rounded-xl mb-1">
+                    <h3>In Queso Emergency</h3>
+                    <p class="text-sm font-bold text-teal-700 ">A grilled flour tortilla stuffed with melted cheese and
+                        seasoned chicken.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;8&period;99</p>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/corn.webp" alt="Mexican Street Corn" class="w-full object-cover rounded-xl mb-1">
+                    <h3>The Corn Identity</h3>
+                    <p class="text-sm font-bold text-teal-700 ">Mexican street corn topped with cotija cheese, crema,
+                        chili powder and lime.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;5&period;49</p>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
+                    <img src="images/horchata.webp" alt="Rice Beverage" class="w-full object-cover rounded-xl mb-1">
+                    <h3>Horchata La Vista</h3>
+                    <p class="text-sm font-bold text-teal-700 ">A refreshing, sweet cinnamon and rice beverage served
+                        over ice.</p>
+                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;3&period;99</p>
+                </article>
+            </div>
         </section>
 
-        <section id="hours">
-            <h2>Business Hours</h2>
-            <ul>
-                <li>
-                    Monday: Closed
-                </li>
+        <!-- Hours & Location -->
+        <section class="py-16 px-4">
+            <div class="mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Hours -->
+                <article id="hours"
+                    class="bg-white p-8 bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800">
+                    <h2 class="text-3xl font-medium text-stone-900 mb-4">Business Hours</h2>
+                    <ul>
+                        <li>
+                            Monday: <strong>Closed</strong>
+                        </li>
 
-                <li>
-                    Tuesday-Thursday: 11 AM-8 PM
-                </li>
+                        <li>
+                            Tuesday-Thursday: <strong>11AM - 8PM</strong>
+                        </li>
 
-                <li>
-                    Friday-Saturday: 11 AM-10 PM
-                </li>
+                        <li>
+                            Friday-Saturday: <strong>11AM - 10PM</strong>
+                        </li>
 
-                <li>
-                    Sunday: 12 PM-6 PM
-                </li>
-            </ul>
+                        <li>
+                            Sunday: <strong>12PM - 6PM</strong>
+                        </li>
+                    </ul>
+                </article>
+
+                <article id="location"
+                    class="bg-white p-8 bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800">
+                    <h2 class="text-3xl font-medium text-stone-900">Where to Find Us</h2>
+                    <p class="text-lg mb-4">Come see us around Baton Rouge!</p>
+                    <ul>
+                        <li>
+                            Monday: <strong>Closed</strong>
+                        </li>
+
+                        <li>
+                            Tuesday-Thursday: <strong>Spanish Town Lunch Lot</strong>
+                        </li>
+
+                        <li>
+                            Friday-Saturday: <strong>Red Stick Night Market</strong>
+                        </li>
+
+                        <li>
+                            Sunday: <strong>Riverfront Food Truck Court</strong>
+                        </li>
+                    </ul>
+                </article>
+            </div>
         </section>
 
-        <section id="location">
-            <h2>Where to Find Us</h2>
-            <p>Find us around Baton Rouge!</p>
-            <ul>
-                <li>
-                    Monday: Closed
-                </li>
+        <!-- Chat Bot Section -->
+        <section id="chat" class="py-16 px-4">
+            <div class="bg-white rounded-2xl shadow-lg shadow-stone-600 border border-stone-800">
+                <div class="bg-stone-900 text-stone-200 rounded-t-2xl px-6 py-4">
+                    <h2 class="text-lg font-bold text-teal-300">Chat with Chip</h2>
+                    <p class="text-sm text-stone-400">Ask about our hours, locations, menu, or prices.</p>
+                </div>
 
-                <li>
-                    Tuesday-Thursday: Spanish Town Lunch Lot
-                </li>
+                <div class="p-6">
+                    <div id="messages"></div>
 
-                <li>
-                    Friday-Saturday: Red Stick Night Market
-                </li>
 
-                <li>
-                    Sunday: Riverfront Food Truck Court
-                </li>
-            </ul>
-        </section>
+                    <div id="status"></div>
 
-        <section id="chat">
-            <h2>Chat with Chip</h2>
+                    <div class="flex gap-3">
+                        <input type="text" id="question" placeholder="How much are the nachos?"
+                            class="flex-1 rounded-2xl border border-stone-300 px-4 py-2.5 text-sm">
+
+                        <button id="ask-btn"
+                            class="bg-teal-600 text-white rounded-2xl hover:bg-teal-500 px-4 py-2.5">Send</button>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
         <p>
-            Nacho Problem - Level 2 Capstone Project &copy; Ryan Arnold 2026
+            Nacho Problem - Level 2 Capstone Project &copy; Ryan Arnold 2026 | All images made with ChatGPT.
         </p>
     </footer>
 
