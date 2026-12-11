@@ -103,3 +103,90 @@ async function askUs() {
 }
 
 askBtn.addEventListener("click", askUs);
+
+// Challenge A: Products Built with JS
+const products = [
+  {
+    name: "Nacho Average Nachos",
+    image: "images/nachos.webp",
+    description:
+      "Tortilla chips piled high with seasoned beef, queso, pico de gallo, jalapeños and sour cream.",
+    price: "$11.99",
+  },
+
+  {
+    name: "Taco 'Bout It",
+    image: "images/tacos.webp",
+    description:
+      "Three street tacos with seasoned carne asada, cilantro, onions and fresh lime.",
+    price: "$9.99",
+  },
+
+  {
+    name: "The Big Wrap",
+    image: "images/wrap.webp",
+    description:
+      "A loaded burrito with grilled chicken, rice, black beans, cheese and house salsa.",
+    price: "$12.49",
+  },
+
+  {
+    name: "In Queso Emergency",
+    image: "images/quesadilla.webp",
+    description:
+      "A grilled flour tortilla stuffed with melted cheese and seasoned chicken.",
+    price: "$8.99",
+  },
+
+  {
+    name: "The Corn Identity",
+    image: "images/corn.webp",
+    description:
+      "Mexican street corn topped with cotija cheese, crema, chili powder and lime.",
+    price: "$5.49",
+  },
+
+  {
+    name: "Horchata La Vista",
+    image: "images/horchata.webp",
+    description:
+      "A refreshing, sweet cinnamon and rice beverage served over ice.",
+    price: "$3.99",
+  },
+];
+
+const productGrid = document.getElementById("product-grid");
+
+function showProducts(list) {
+  list.forEach(function (product) {
+    const card = document.createElement("article");
+    card.className =
+      "bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4";
+
+    const picture = document.createElement("img");
+    picture.src = product.image;
+    picture.alt = product.description;
+    picture.className = "w-full object-cover rounded-xl mb-1";
+
+    const name = document.createElement("h3");
+    name.textContent = product.name;
+    name.className = "text-lg font-bold text-stone-900 mt-1";
+
+    const desc = document.createElement("p");
+    desc.textContent = product.description;
+    desc.className = "text-sm font-bold text-teal-700";
+
+    const price = document.createElement("p");
+    price.textContent = product.price;
+    price.className = "text-lg text-stone-600 mt-2 font-bold";
+
+    card.appendChild(picture);
+    card.appendChild(name);
+    card.appendChild(desc);
+    card.appendChild(price);
+
+    productGrid.appendChild(card);
+  });
+}
+
+showProducts(products);
