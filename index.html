@@ -53,60 +53,7 @@
 
             <!-- Card Container -->
             <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/nachos.webp" alt="Loaded Nachos" class="w-full object-cover rounded-xl mb-1">
-                    <h3>Nacho Average Nachos</h3>
-                    <p class="text-sm font-bold text-teal-700 ">Tortilla chips piled high with seasoned beef, queso,
-                        pico de gallo, jalapeños and sour cream.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;11&period;99</p>
-                </article>
 
-                
-                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/tacos.webp" alt="Street Tacos" class="w-full object-cover rounded-xl mb-1">
-                    <h3>Taco 'Bout It</h3>
-                    <p class="text-sm font-bold text-teal-700 ">Three street tacos with seasoned carne asada, cilantro,
-                        onions and fresh lime.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;9&period;99</p>
-                </article>
-
-                
-                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/wrap.webp" alt="Big Burrito Wrap" class="w-full object-cover rounded-xl mb-1">
-                    <h3>The Big Wrap</h3>
-                    <p class="text-sm font-bold text-teal-700 ">A loaded burrito with grilled chicken, rice, black
-                        beans, cheese and house salsa.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;12&period;49</p>
-                </article>
-
-                
-                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/quesadilla.webp" alt="Chicken Quesadilla"
-                        class="w-full object-cover rounded-xl mb-1">
-                    <h3>In Queso Emergency</h3>
-                    <p class="text-sm font-bold text-teal-700 ">A grilled flour tortilla stuffed with melted cheese and
-                        seasoned chicken.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;8&period;99</p>
-                </article>
-
-                
-                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/corn.webp" alt="Mexican Street Corn" class="w-full object-cover rounded-xl mb-1">
-                    <h3>The Corn Identity</h3>
-                    <p class="text-sm font-bold text-teal-700 ">Mexican street corn topped with cotija cheese, crema,
-                        chili powder and lime.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;5&period;49</p>
-                </article>
-
-                
-                <article class="bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800 p-4">
-                    <img src="images/horchata.webp" alt="Rice Beverage" class="w-full object-cover rounded-xl mb-1">
-                    <h3>Horchata La Vista</h3>
-                    <p class="text-sm font-bold text-teal-700 ">A refreshing, sweet cinnamon and rice beverage served
-                        over ice.</p>
-                    <p class="text-lg text-stone-600 mt-2 font-bold">&dollar;3&period;99</p>
-                </article> -->
             </div>
         </section>
 
@@ -170,11 +117,14 @@
                 </div>
 
                 <div class="p-6">
+
+                    <!-- Container for message history -->
                     <div id="messages"></div>
 
-
+                    <!-- Container for Loading or Error messages -->
                     <div id="status"></div>
 
+                    <!-- User Input and Ask Button -->
                     <div class="flex gap-3">
                         <input type="text" id="question" placeholder="How much are the nachos?"
                             class="flex-1 rounded-2xl border border-stone-300 px-4 py-2.5 text-sm">
@@ -182,6 +132,19 @@
                         <button id="ask-btn"
                             class="bg-teal-600 text-white rounded-2xl hover:bg-teal-500 px-4 py-2.5">Send</button>
                     </div>
+
+                    <!-- Challenge H: Quick Action Buttons -->
+                    <p class="mt-4 mb-4 font-bold text-stone-600 ">Try Asking:</p>
+
+                    <button id="hours-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">What are your
+                        hours?</button>
+
+                    <button id="location-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">Where are you
+                        located?</button>
+
+                    <button id="value-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">What items do
+                        you have under $10.00?</button>
+
                 </div>
             </div>
         </section>

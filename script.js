@@ -55,10 +55,10 @@ function addMessage(who, text) {
   bubble.textContent = text;
   if (who === "you") {
     bubble.className =
-      "ml-auto w-fit max-w-[80%] bg-teal-600 text-white rounded-lg px-3 py-2 text-sm";
+      "ml-auto my-4 w-fit max-w-[80%] bg-teal-600 text-white rounded-lg px-3 py-2 text-sm";
   } else {
     bubble.className =
-      "mr-auto w-fit max-w-[80%] bg-stone-200 text-stone-600 rounded-lg px-3 py-2 text-sm";
+      "mr-auto my-4 w-fit max-w-[80%] bg-stone-200 text-stone-600 rounded-lg px-3 py-2 text-sm";
   }
 
   messages.appendChild(bubble);
@@ -74,7 +74,8 @@ async function askUs() {
 
   addMessage("you", question);
 
-  questionBox.textContent = "";
+  questionBox.value = "";
+
   statusText.textContent = "Thinking...";
 
   try {
@@ -190,3 +191,29 @@ function showProducts(list) {
 }
 
 showProducts(products);
+
+// Challenge H: Quick Action Buttons for chatbot
+const hoursQuick = document.getElementById("hours-quick");
+const locationQuick = document.getElementById("location-quick");
+const valueQuick = document.getElementById("value-quick");
+
+hoursQuick.addEventListener("click", function () {
+  questionBox.value = "What are your hours?";
+  askUs();
+});
+
+locationQuick.addEventListener("click", function () {
+  questionBox.value = "Where are you located?";
+  askUs();
+});
+
+valueQuick.addEventListener("click", function () {
+  questionBox.value = "What items do you have under $10.00?";
+  askUs();
+});
+
+questionBox.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    askUs();
+  }
+})
