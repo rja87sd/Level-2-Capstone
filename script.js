@@ -55,10 +55,10 @@ function addMessage(who, text) {
   bubble.textContent = text;
   if (who === "you") {
     bubble.className =
-      "ml-auto my-4 w-fit max-w-[80%] bg-teal-600 text-white rounded-lg px-3 py-2 text-sm";
+      "ml-auto my-3 w-fit max-w-[80%] bg-lime-800 text-amber-50 rounded-xl px-4 py-3 text-sm";
   } else {
     bubble.className =
-      "mr-auto my-4 w-fit max-w-[80%] bg-stone-200 text-stone-600 rounded-lg px-3 py-2 text-sm";
+      "mr-auto my-3 w-fit max-w-[80%] bg-amber-100 text-stone-900 border border-amber-300 rounded-xl px-4 py-3 text-sm";
   }
 
   messages.appendChild(bubble);

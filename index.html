@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth scroll-pt-24">
+<html lang="en" class="scroll-smooth scroll-pt-32">
 
 <head>
     <meta charset="UTF-8">
@@ -8,152 +8,245 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
 </head>
 
-<body class="bg-stone-200 text-stone-800">
-    <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
+<body class="bg-amber-50 text-stone-900">
+
+    <header class="sticky top-0 z-50 bg-stone-900 text-amber-50 border-b-4 border-amber-400">
 
         <!-- Nav Bar -->
-        <nav class="flex flex-wrap justify-between items-center gap-3">
+        <nav class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4 px-6 py-5">
 
-            <a href="#" class="text-4xl font-bold text-teal-300">Nacho Problem</a>
+            <a href="#" class="text-3xl font-black uppercase text-amber-400">Nacho Problem</a>
 
-            <ul class="flex gap-6 text-sm font-medium">
+            <ul class="flex flex-wrap items-center gap-5 text-sm font-bold uppercase">
                 <li>
-                    <a href="#menu" class="hover:text-teal-300">Menu</a>
+                    <a href="#menu" class="hover:text-amber-400">Menu</a>
                 </li>
                 <li>
-                    <a href="#hours" class="hover:text-teal-300">Hours</a>
+                    <a href="#hours" class="hover:text-amber-400">Hours</a>
                 </li>
                 <li>
-                    <a href="#location" class="hover:text-teal-300">Location</a>
+                    <a href="#location" class="hover:text-amber-400">Location</a>
                 </li>
                 <li>
-                    <a href="#chat" class="bg-teal-600 px-3 py-1 rounded-md hover:bg-teal-500">Ask Chip</a>
+                    <a href="#chat" class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">Ask Chip</a>
                 </li>
             </ul>
         </nav>
     </header>
 
     <main>
+
         <!-- Hero Section -->
-        <section id="hero" class="bg-stone-800 text-stone-100 py-20 px-4">
-            <div class="text-center">
-                <h1 class="text-4xl font-bold md:text-6xl">Nacho Problem</h1>
-                <p class="text-teal-300 text-xl uppercase mb-8">Big Flavor. Zero Worries.</p>
+        <section id="hero" class="bg-lime-800 text-amber-50 py-24 md:py-32 px-6 border-b-8 border-amber-400">
+
+            <div class="max-w-6xl mx-auto">
+
+                <p class="text-amber-400 text-sm font-bold uppercase tracking-widest mb-4">
+                    Mexican Street Food | Baton Rouge, LA
+                </p>
+
+                <h1 class="text-5xl md:text-8xl font-black uppercase leading-none">
+                    Nacho Problem
+                </h1>
+
+                <p class="text-amber-400 text-2xl md:text-3xl font-bold mt-4 mb-6">
+                    Big Flavor. Zero Worries.
+                </p>
+
+                <p class="max-w-xl text-lg leading-relaxed mb-8">
+                    Loaded nachos, street tacos, and fresh Mexican-inspired
+                    favorites served straight from the truck.
+                </p>
+
                 <a href="#menu"
-                    class="text-stone-300 bg-teal-600 px-6 py-3 rounded-md hover:bg-teal-500 hover:text-stone-600">Check
-                    Out Our Menu</a>
+                    class="inline-block text-white bg-red-700 font-bold uppercase px-8 py-4 rounded-lg hover:bg-red-800">
+                    Check Out Our Menu
+                </a>
+
             </div>
         </section>
 
         <!-- Menu Section -->
-        <section id="menu" class="m-8">
-            <h2 class="text-3xl">Menu</h2>
-            <p class="text-stone-600 mt-2 mb-8">All dishes come with your choice of rice or beans, guacamole, chili
-                sauce, and drink.</p>
+        <section id="menu" class="max-w-7xl mx-auto px-6 py-16">
+
+            <h2 class="text-4xl font-black uppercase text-center">Menu</h2>
+
+            <div class="bg-amber-400 w-24 h-1 mx-auto my-4"></div>
+
+            <p class="text-stone-700 text-center max-w-2xl mx-auto mb-10">
+                All dishes come with your choice of rice or beans, guacamole,
+                chili sauce, and drink.
+            </p>
 
             <!-- Card Container -->
-            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
             </div>
         </section>
 
         <!-- Hours & Location -->
-        <section class="py-16 px-4">
-            <div class="mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+        <section class="bg-stone-900 text-amber-50 py-16 px-6">
+
+            <h2 class="text-4xl font-black uppercase text-center text-amber-400 mb-10">
+                Find the Truck
+            </h2>
+
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
                 <!-- Hours -->
-                <article id="hours"
-                    class="bg-white p-8 bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800">
-                    <h2 class="text-3xl font-medium text-stone-900 mb-4">Business Hours</h2>
-                    <ul>
-                        <li>
-                            Monday: <strong>Closed</strong>
+                <article id="hours" class="bg-amber-50 text-stone-900 p-8 rounded-xl border-t-8 border-red-700">
+
+                    <h2 class="text-2xl font-black uppercase text-red-700 mb-6">
+                        Business Hours
+                    </h2>
+
+                    <ul class="divide-y divide-stone-300">
+                        <li class="py-3">
+                            Monday: <strong class="text-red-700">Closed</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Tuesday-Thursday: <strong>11AM - 8PM</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Friday-Saturday: <strong>11AM - 10PM</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Sunday: <strong>12PM - 6PM</strong>
                         </li>
                     </ul>
                 </article>
 
-                <article id="location"
-                    class="bg-white p-8 bg-white rounded-xl shadow-md shadow-stone-600 border border-stone-800">
-                    <h2 class="text-3xl font-medium text-stone-900">Where to Find Us</h2>
-                    <p class="text-lg mb-4">Come see us around Baton Rouge!</p>
-                    <ul>
-                        <li>
-                            Monday: <strong>Closed</strong>
+                <!-- Location -->
+                <article id="location" class="bg-amber-50 text-stone-900 p-8 rounded-xl border-t-8 border-lime-800">
+
+                    <h2 class="text-2xl font-black uppercase text-lime-800 mb-2">
+                        Where to Find Us
+                    </h2>
+
+                    <p class="text-stone-600 mb-6">
+                        Come see us around Baton Rouge!
+                    </p>
+
+                    <ul class="divide-y divide-stone-300">
+                        <li class="py-3">
+                            Monday: <strong class="text-red-700">Closed</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Tuesday-Thursday: <strong>Spanish Town Lunch Lot</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Friday-Saturday: <strong>Red Stick Night Market</strong>
                         </li>
 
-                        <li>
+                        <li class="py-3">
                             Sunday: <strong>Riverfront Food Truck Court</strong>
                         </li>
                     </ul>
+
+                    <p class="mt-6 font-bold text-lime-800">
+                        Call us: (555) 867-5309
+                    </p>
+
                 </article>
             </div>
         </section>
 
         <!-- Chat Bot Section -->
-        <section id="chat" class="py-16 px-4">
-            <div class="bg-white rounded-2xl shadow-lg shadow-stone-600 border border-stone-800">
-                <div class="bg-stone-900 text-stone-200 rounded-t-2xl px-6 py-4">
-                    <h2 class="text-lg font-bold text-teal-300">Chat with Chip</h2>
-                    <p class="text-sm text-stone-400">Ask about our hours, locations, menu, or prices.</p>
+        <section id="chat" class="py-16 px-6">
+
+            <!-- <h2 class="text-4xl font-black uppercase text-center mb-3">
+                Got Questions?
+            </h2>
+
+            <p class="text-stone-600 text-center mb-10">
+                Chip is here to help!
+            </p> -->
+
+            <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg border border-stone-300 overflow-hidden">
+
+                <div class="bg-lime-800 text-amber-50 px-6 py-5 border-b-4 border-amber-400">
+
+                    <h2 class="text-2xl font-black text-amber-400">
+                        Chat with Chip
+                    </h2>
+
+                    <p class="text-sm mt-1">
+                        Ask about our hours, locations, menu, or prices.
+                    </p>
+
                 </div>
 
                 <div class="p-6">
 
                     <!-- Container for message history -->
-                    <div id="messages"></div>
+                    <div id="messages" class="bg-amber-50 rounded-lg p-4 min-h-40 max-h-96 overflow-y-auto mb-4"></div>
 
                     <!-- Container for Loading or Error messages -->
-                    <div id="status"></div>
+                    <div id="status" class="text-red-700 text-sm font-bold mb-3" aria-live="polite"></div>
 
                     <!-- User Input and Ask Button -->
+                    <label for="question" class="block font-bold text-sm mb-2">
+                        Ask Chip a question:
+                    </label>
+
                     <div class="flex gap-3">
                         <input type="text" id="question" placeholder="How much are the nachos?"
-                            class="flex-1 rounded-2xl border border-stone-300 px-4 py-2.5 text-sm">
+                            class="flex-1 min-w-0 rounded-lg border-2 border-stone-300 px-4 py-3 text-sm focus:border-lime-800 focus:outline-none">
 
                         <button id="ask-btn"
-                            class="bg-teal-600 text-white rounded-2xl hover:bg-teal-500 px-4 py-2.5">Send</button>
+                            class="bg-red-700 text-white font-bold rounded-lg hover:bg-red-800 px-6 py-3">
+                            Send
+                        </button>
                     </div>
 
                     <!-- Challenge H: Quick Action Buttons -->
-                    <p class="mt-4 mb-4 font-bold text-stone-600 ">Try Asking:</p>
+                    <p class="mt-6 mb-3 font-bold uppercase text-stone-700 text-sm">
+                        Try Asking:
+                    </p>
 
-                    <button id="hours-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">What are your
-                        hours?</button>
+                    <div class="flex flex-wrap gap-2">
 
-                    <button id="location-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">Where are you
-                        located?</button>
+                        <button id="hours-quick"
+                            class="bg-amber-400 text-stone-900 text-sm font-bold px-4 py-2 rounded-lg hover:bg-amber-500">
+                            What are your hours?
+                        </button>
 
-                    <button id="value-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">What items do
-                        you have under $10.00?</button>
+                        <button id="location-quick"
+                            class="bg-amber-400 text-stone-900 text-sm font-bold px-4 py-2 rounded-lg hover:bg-amber-500">
+                            Where are you located?
+                        </button>
 
+                        <button id="value-quick"
+                            class="bg-amber-400 text-stone-900 text-sm font-bold px-4 py-2 rounded-lg hover:bg-amber-500">
+                            What items do you have under $10.00?
+                        </button>
+
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
-        <p>
-            Nacho Problem - Level 2 Capstone Project &copy; Ryan Arnold 2026 | All images made with ChatGPT.
+    <footer class="bg-stone-900 text-amber-50 text-center px-6 py-8 border-t-4 border-amber-400">
+
+        <p class="text-2xl font-black uppercase text-amber-400 mb-2">
+            Nacho Problem
         </p>
+
+        <p class="font-bold mb-4">
+            Big Flavor. Zero Worries.
+        </p>
+
+        <p class="text-sm text-stone-400">
+            Nacho Problem - Level 2 Capstone Project &copy; Ryan Arnold 2026 |
+            All images made with ChatGPT.
+        </p>
+
     </footer>
 
     <script src="script.js"></script>
