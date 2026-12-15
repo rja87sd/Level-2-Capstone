@@ -23,6 +23,7 @@ const systemPrompt = `
     - Sunday: Riverfront Food Truck Court
 
     Menu: 
+    - All dishes listed below come with the customer's choice of rice or beans, guacamole, chili sauce, and drink.
     - Nacho Average Nachos: Tortilla chips piled high with seasoned beef, 
       queso, pico de gallo, jalapeños and sour cream. 
       Price - $11.99
@@ -62,6 +63,7 @@ function addMessage(who, text) {
   }
 
   messages.appendChild(bubble);
+  messages.scrollTop = messages.scrollHeight;
 }
 
 async function askUs() {
@@ -91,7 +93,7 @@ async function askUs() {
     console.log(data);
 
     if (!response.ok) {
-      statusText.textContent = `Oops! Something went wrong: ${response.error}`;
+      statusText.textContent = `Oops! Something went wrong: ${data.error}`;
       return;
     }
 
